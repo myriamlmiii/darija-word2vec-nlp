@@ -139,7 +139,7 @@ model = Word2Vec(
 - **Throughput:** ~33,000 sentences/minute
 - **Peak Memory:** 30GB (~94% of available RAM)
 - **CPU Utilization:** 100% sustained across all cores
-- **Training Time (3M):** 90 minutes (~5.4K sentences/second)
+- **Training Time (3M):** 90 minutes (~55O sentences/second)
 - **Convergence:** Stable loss decrease across 10 epochs
 - **Final Vocabulary:** 500K+ unique Darija tokens
 
