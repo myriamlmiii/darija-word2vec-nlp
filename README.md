@@ -1,6 +1,8 @@
 # Darija Word Embeddings: Neural NLP for Low-Resource Arabic Dialects
 
-A neural word embedding system for Moroccan Darija using Word2Vec Skip-gram with negative sampling, trained on 3 million sentences from a curated 8.7M sentence corpus to advance natural language processing capabilities for under-resourced North African languages.
+What does Word2Vec learn from the different ways people write Moroccan Darija? In the [saved notebook](nlp_final.ipynb), the nearest neighbor of **بزاف** (“a lot”) is **بزااف**. The model groups the two spellings together with a cosine similarity of **0.899**.
+
+The notebook shows the **1 million sentence** run. The [project report](darija_word2vec_final_report.pdf) covers both that run and a larger experiment on **3 million sentences** from the 8.7 million sentence corpus. Both use skip-gram Word2Vec with negative sampling.
 
 ## 🎯 Research Motivation
 
@@ -239,7 +241,7 @@ model = Word2Vec(
 
 ## 📄 Technical Documentation
 
-For complete implementation details, training logs, hyperparameter experiments, performance analysis, and hardware configuration specifications, see the [full project documentation](darija-word-embeddings.pdf).
+For complete implementation details, training logs, hyperparameter experiments, performance analysis, and hardware configuration specifications, see the [full project documentation](darija_word2vec_final_report.pdf).
 
 ## 🎓 Project Context
 
